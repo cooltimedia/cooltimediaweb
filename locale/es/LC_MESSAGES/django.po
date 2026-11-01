@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-08 15:02-0500\n"
+"POT-Creation-Date: 2026-11-01 13:53-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: app/settings/base.py:155
+#: app/settings/base.py:156
 msgid "English"
 msgstr "Inglés"
 
-#: app/settings/base.py:156
+#: app/settings/base.py:157
 msgid "Spanish"
 msgstr "Español"
 
@@ -70,19 +70,19 @@ msgstr "Navegación móvil"
 msgid "Explore our"
 msgstr "Explorar demo"
 
-#: blog/templates/blog/blog_index_page.html:74
+#: blog/templates/blog/blog_index_page.html:69
 msgid "Read more"
 msgstr "Leer más"
 
-#: blog/templates/blog/blog_index_page.html:96
+#: blog/templates/blog/blog_index_page.html:91
 msgid "We will soon share our experiences."
 msgstr "Pronto compartiremos nuestras experiencias."
 
-#: blog/templates/blog/blog_page.html:50
+#: blog/templates/blog/blog_page.html:54
 msgid "Cooltimedia Team"
 msgstr "Equipo de Cooltimedia"
 
-#: blog/templates/blog/blog_page.html:57
+#: blog/templates/blog/blog_page.html:61
 msgid "By"
 msgstr "Por"
 
@@ -170,7 +170,7 @@ msgstr ""
 "eliminar tareas repetitivas, errores manuales y fricciones."
 
 #: home/templates/home/home_page.html:223
-#: home/templates/home/services/service_page.html:244
+#: home/templates/home/services/service_page.html:245
 msgid "Operations"
 msgstr "Operaciones"
 
@@ -227,7 +227,7 @@ msgstr ""
 "críticos, sin interrumpir los procesos core del negocio."
 
 #: home/templates/home/home_page.html:277
-#: home/templates/home/services/service_page.html:272
+#: home/templates/home/services/service_page.html:273
 msgid "Integration"
 msgstr "Integración"
 
@@ -483,7 +483,10 @@ msgid ""
 "Cooltimedia is a specialized software and data engineering practice founded "
 "and led by Jair Manuel Poveda Frago, an enterprise Python, Django, and data "
 "engineer based in Panama."
-msgstr "Cooltimedia es un estudio de ingeniería de software y datos fundado y dirigido por Jair Manuel Poveda Frago, ingeniero experto en Python, Django y datos basado en Panamá."
+msgstr ""
+"Cooltimedia es un estudio de ingeniería de software y datos fundado y "
+"dirigido por Jair Manuel Poveda Frago, ingeniero experto en Python, Django y "
+"datos basado en Panamá."
 
 #: home/templates/home/home_page.html:528
 msgid ""
@@ -492,7 +495,10 @@ msgid ""
 "improvements to cloud-scale platforms that automate critical operations and "
 "unify fragmented business data."
 msgstr ""
-"Desde 2016, hemos diseñado soluciones para más de 20 organizaciones en Panamá e internacionalmente, abarcando desde mejoras puntuales de productividad hasta plataformas a escala de la nube que automatizan operaciones críticas y unifican datos de negocio fragmentados."
+"Desde 2016, hemos diseñado soluciones para más de 20 organizaciones en "
+"Panamá e internacionalmente, abarcando desde mejoras puntuales de "
+"productividad hasta plataformas a escala de la nube que automatizan "
+"operaciones críticas y unifican datos de negocio fragmentados."
 
 #: home/templates/home/home_page.html:531
 msgid ""
@@ -503,15 +509,22 @@ msgid ""
 "to excellence and proactive execution has also earned prestigious technology "
 "awards in Panama, reflecting the level of engineering and care we bring to "
 "every engagement."
-msgstr "Operamos bajo un enfoque boutique de alto rendimiento. Ya sea colaborando directamente con directores de negocio o integrándonos a equipos de desarrollo existentes como socios técnicos especializados, aportamos estándares corporativos, programación defensiva y documentación técnica profunda en cada entrega. Nuestra iniciativa y dedicación han sido reconocidas con premios de tecnología en Panamá, reflejando el rigor de ingeniería que aportamos a cada proyecto."
+msgstr ""
+"Operamos bajo un enfoque boutique de alto rendimiento. Ya sea colaborando "
+"directamente con directores de negocio o integrándonos a equipos de "
+"desarrollo existentes como socios técnicos especializados, aportamos "
+"estándares corporativos, programación defensiva y documentación técnica "
+"profunda en cada entrega. Nuestra iniciativa y dedicación han sido "
+"reconocidas con premios de tecnología en Panamá, reflejando el rigor de "
+"ingeniería que aportamos a cada proyecto."
 
 #: home/templates/home/home_page.html:545
 msgid "View my LinkedIn profile"
 msgstr "Ver mi perfil en LinkedIn"
 
 #: home/templates/home/home_page.html:593
-#: home/templates/home/services/service_page.html:670
-#: home/templates/home/services/services_page.html:316
+#: home/templates/home/services/service_page.html:946
+#: home/templates/home/services/services_page.html:318
 msgid "Ready to start?"
 msgstr "¿Listo para comenzar?"
 
@@ -533,9 +546,22 @@ msgstr ""
 "de alto rendimiento, estoy listo para ayudarte. Sin formularios complicados: "
 "solo una conversación directa sobre los objetivos de tu negocio."
 
+#: home/templates/home/home_page.html:602
+#: home/templates/home/services/service_page.html:964
+#: home/templates/home/services/services_page.html:336
+#: home/templates/home/solutions/solutions_page.html:433
+msgid "Contact Cooltimedia through WhatsApp"
+msgstr "Contacta con Cooltimedia a través de WhatsApp"
+
 #: home/templates/home/home_page.html:606
 msgid "Let's talk on WhatsApp"
 msgstr "Mensaje por WhatsApp"
+
+#: home/templates/home/home_page.html:608
+#: home/templates/home/services/service_page.html:972
+#: home/templates/home/services/services_page.html:353
+msgid "Contact Cooltimedia through Email"
+msgstr "Contacta con Cooltimedia por correo electrónico"
 
 #: home/templates/home/home_page.html:612
 msgid "Send me an Email"
@@ -553,20 +579,20 @@ msgstr "Atención bilingüe (EN/ES)"
 msgid "No-obligation strategy call"
 msgstr "Consulta estratégica sin compromiso"
 
-#: home/templates/home/services/service_page.html:74
+#: home/templates/home/services/service_page.html:75
 #, python-format
 msgid "%(service_title)s service"
 msgstr "Servicio de %(service_title)s"
 
-#: home/templates/home/services/service_page.html:94
-msgid "Discuss a project"
-msgstr "Conversemos sobre un proyecto"
+#: home/templates/home/services/service_page.html:95
+msgid "Request a Data Workflow Assessment"
+msgstr "Solicita una evaluación de tu flujo de datos"
 
-#: home/templates/home/services/service_page.html:230
+#: home/templates/home/services/service_page.html:231
 msgid "Custom platforms for critical business operations"
 msgstr "Plataformas a medida para operaciones empresariales críticas"
 
-#: home/templates/home/services/service_page.html:234
+#: home/templates/home/services/service_page.html:235
 msgid ""
 "We build high-engineered Django and Python solutions that eliminate "
 "operational chaos, return time to your team, and lay the foundation for "
@@ -576,11 +602,11 @@ msgstr ""
 "eliminan el caos operativo, devuelven tiempo a tu equipo y sientan las bases "
 "para un crecimiento sin fricciones."
 
-#: home/templates/home/services/service_page.html:248
+#: home/templates/home/services/service_page.html:249
 msgid "Internal platforms"
 msgstr "Plataformas internas"
 
-#: home/templates/home/services/service_page.html:252
+#: home/templates/home/services/service_page.html:253
 msgid ""
 "Custom-built systems designed to automate repetitive tasks, centralize "
 "workflows, and unleash your team's creative potential by removing "
@@ -590,15 +616,15 @@ msgstr ""
 "flujos de trabajo y liberar el potencial creativo de tus colaboradores al "
 "eliminar los cuellos de botella operativos."
 
-#: home/templates/home/services/service_page.html:258
+#: home/templates/home/services/service_page.html:259
 msgid "Commercial"
 msgstr "Comercial"
 
-#: home/templates/home/services/service_page.html:262
+#: home/templates/home/services/service_page.html:263
 msgid "Customer and partner portals"
 msgstr "Portales para clientes y socios"
 
-#: home/templates/home/services/service_page.html:266
+#: home/templates/home/services/service_page.html:267
 msgid ""
 "Secure, intuitive portals for quotations, orders, and specialized processes "
 "that elevate user experience and ensure fast, friction-free adoption."
@@ -607,11 +633,11 @@ msgstr ""
 "especializados que mejoran la experiencia del usuario y facilitan una "
 "adopción rápida y sin complicaciones."
 
-#: home/templates/home/services/service_page.html:276
+#: home/templates/home/services/service_page.html:277
 msgid "Connected applications"
 msgstr "Aplicaciones conectadas"
 
-#: home/templates/home/services/service_page.html:280
+#: home/templates/home/services/service_page.html:281
 msgid ""
 "Advanced data engineering to interconnect your databases, APIs, cloud "
 "services, and legacy systems into a reliable, error-free ecosystem."
@@ -620,15 +646,15 @@ msgstr ""
 "servicios en la nube y sistemas heredados en un ecosistema confiable y libre "
 "de errores."
 
-#: home/templates/home/services/service_page.html:286
+#: home/templates/home/services/service_page.html:287
 msgid "Growth"
 msgstr "Crecimiento"
 
-#: home/templates/home/services/service_page.html:290
+#: home/templates/home/services/service_page.html:291
 msgid "Scalable foundations"
 msgstr "Bases escalables"
 
-#: home/templates/home/services/service_page.html:294
+#: home/templates/home/services/service_page.html:295
 msgid ""
 "Robust architectures designed under the principle of radical simplicity, "
 "built to scale securely as your data and business goals evolve."
@@ -637,73 +663,70 @@ msgstr ""
 "preparadas para evolucionar de manera segura a medida que crecen tus datos y "
 "tus metas de negocio."
 
-#: home/templates/home/services/service_page.html:303
+#: home/templates/home/services/service_page.html:304
 msgid "Reliable data systems built around your business decisions"
-msgstr ""
-"Sistemas de datos confiables diseñados en torno a tus decisiones de negocio"
+msgstr "Sistemas de datos confiables diseñados para tus decisiones de negocio"
 
-#: home/templates/home/services/service_page.html:310
+#: home/templates/home/services/service_page.html:311
 msgid "Automated data pipelines"
 msgstr "Pipelines de datos automatizados"
 
-#: home/templates/home/services/service_page.html:314
+#: home/templates/home/services/service_page.html:315
 msgid ""
-"Automated extraction, transformation, and secure delivery of operational "
-"data, eliminating manual processing bottlenecks."
+"Extract, validate, transform, and deliver operational data automatically, "
+"reducing repetitive processing and manual consolidation."
 msgstr ""
-"Extracción, transformación y entrega segura de datos operativos de forma "
-"automatizada, eliminando cuellos de botella de procesamiento manual."
+"Extraemos, validamos, transformamos y entregamos datos operativos "
+"automáticamente, reduciendo procesos repetitivos y consolidaciones manuales."
 
-#: home/templates/home/services/service_page.html:320
-msgid "Centralized source of truth"
-msgstr "Fuente única de verdad centralizada"
+#: home/templates/home/services/service_page.html:321
+msgid "Centralized and Consistent Data"
+msgstr "Datos centralizados y coherentes"
 
-#: home/templates/home/services/service_page.html:324
+#: home/templates/home/services/service_page.html:325
 msgid ""
-"Consolidate fragmented business databases into a single, secure, and "
-"controlled repository for dependable analysis."
+"Consolidate information from databases, applications, APIs, and files into a "
+"controlled repository for analysis and reporting."
 msgstr ""
-"Consolidación de bases de datos fragmentadas en un repositorio único, seguro "
-"y controlado para realizar análisis empresariales confiables."
+"Consolidamos información de bases de datos, aplicaciones, APIs y archivos en "
+"un repositorio controlado para análisis y reportes."
 
-#: home/templates/home/services/service_page.html:330
-msgid "Bulletproof data quality"
-msgstr "Calidad de datos a prueba de fallos"
+#: home/templates/home/services/service_page.html:331
+msgid "Data Quality and Observability"
+msgstr "Calidad y observabilidad de datos"
 
-#: home/templates/home/services/service_page.html:334
+#: home/templates/home/services/service_page.html:335
 msgid ""
-"Automated validation and continuous monitoring to detect and resolve "
-"corrupted, inconsistent, or duplicate information before it impacts "
-"decisions."
+"Apply validation rules, execution logs, and monitoring to detect incomplete, "
+"inconsistent, duplicated, or unexpected data."
 msgstr ""
-"Validación automatizada y monitoreo continuo para detectar y resolver "
-"información corrupta, inconsistente o duplicada antes de que afecte la toma "
-"de decisiones."
+"Aplicamos reglas de validación, registros de ejecución y monitoreo para "
+"detectar datos incompletos, inconsistentes, duplicados o inesperados."
 
-#: home/templates/home/services/service_page.html:340
-msgid "Ready-for-decision modeling"
-msgstr "Modelado de datos para toma de decisiones"
+#: home/templates/home/services/service_page.html:341
+msgid "Data Models for Decision-Making"
+msgstr "Modelos de datos para la toma de decisiones"
 
-#: home/templates/home/services/service_page.html:344
+#: home/templates/home/services/service_page.html:345
 msgid ""
-"Clean, deeply documented data models prepared for dependable dashboards, "
-"strategic reporting, and seamless team adoption."
+"Create documented data models that support consistent metrics, reliable "
+"dashboards, and operational reporting."
 msgstr ""
-"Modelos de datos limpios y profundamente documentados, preparados para "
-"tableros confiables, reportes estratégicos y una adopción ágil del equipo."
+"Creamos modelos de datos documentados que respaldan métricas coherentes, "
+"tableros confiables y reportes operativos."
 
-#: home/templates/home/services/service_page.html:353
+#: home/templates/home/services/service_page.html:354
 msgid ""
 "Reliable automation designed to eliminate bottlenecks and return your time"
 msgstr ""
 "Automatización confiable diseñada para eliminar cuellos de botella y "
 "devolverte tu tiempo"
 
-#: home/templates/home/services/service_page.html:360
+#: home/templates/home/services/service_page.html:361
 msgid "Operational workflow automation"
 msgstr "Automatización de flujos de trabajo operativos"
 
-#: home/templates/home/services/service_page.html:364
+#: home/templates/home/services/service_page.html:365
 msgid ""
 "Automate repetitive tasks, notifications, reconciliations, and approvals, "
 "freeing your team to focus on strategic work."
@@ -711,11 +734,11 @@ msgstr ""
 "Automatiza tareas repetitivas, notificaciones, conciliaciones y "
 "aprobaciones, liberando a tu equipo para concentrarse en trabajo estratégico."
 
-#: home/templates/home/services/service_page.html:370
+#: home/templates/home/services/service_page.html:371
 msgid "Automated reporting & analytics"
 msgstr "Reportes y analítica automatizados"
 
-#: home/templates/home/services/service_page.html:374
+#: home/templates/home/services/service_page.html:375
 msgid ""
 "Scheduled collection, validation, and delivery of business reports, ensuring "
 "accurate and timely insights without manual errors."
@@ -723,11 +746,11 @@ msgstr ""
 "Recopilación, validación y entrega programada de reportes de negocio, "
 "asegurando información precisa y oportuna sin errores manuales."
 
-#: home/templates/home/services/service_page.html:380
+#: home/templates/home/services/service_page.html:381
 msgid "Intelligent document processing"
 msgstr "Procesamiento inteligente de documentos"
 
-#: home/templates/home/services/service_page.html:384
+#: home/templates/home/services/service_page.html:385
 msgid ""
 "Robust ingestion and transformation of Excel, CSV, PDF, and XML files, "
 "turning unstructured data chaos into clean database records."
@@ -736,11 +759,11 @@ msgstr ""
 "convirtiendo el caos de datos desestructurados en registros limpios de base "
 "de datos."
 
-#: home/templates/home/services/service_page.html:390
+#: home/templates/home/services/service_page.html:391
 msgid "Monitored scheduled tasks"
 msgstr "Tareas programadas monitoreadas"
 
-#: home/templates/home/services/service_page.html:394
+#: home/templates/home/services/service_page.html:395
 msgid ""
 "Continuous, secure Python scripts that run on a schedule or trigger "
 "automatically, fully monitored to ensure silent, error-free operation."
@@ -749,7 +772,7 @@ msgstr ""
 "por eventos, monitoreados para garantizar una operación silenciosa y sin "
 "errores."
 
-#: home/templates/home/services/service_page.html:403
+#: home/templates/home/services/service_page.html:404
 msgid ""
 "Bulletproof integrations that unify your systems and eliminate operational "
 "gaps"
@@ -757,11 +780,11 @@ msgstr ""
 "Integraciones a prueba de fallos que unifican tus sistemas y eliminan "
 "brechas operativas"
 
-#: home/templates/home/services/service_page.html:410
+#: home/templates/home/services/service_page.html:411
 msgid "Frictionless CRM & sales sync"
 msgstr "Sincronización de CRM y ventas sin fricciones"
 
-#: home/templates/home/services/service_page.html:414
+#: home/templates/home/services/service_page.html:415
 msgid ""
 "Secure, real-time synchronization between sales pipelines, customer "
 "databases, and internal operational platforms."
@@ -769,11 +792,11 @@ msgstr ""
 "Sincronización segura y en tiempo real entre tus embudos de ventas, bases de "
 "datos de clientes y plataformas operativas internas."
 
-#: home/templates/home/services/service_page.html:420
+#: home/templates/home/services/service_page.html:421
 msgid "Secure ERP & business systems"
 msgstr "ERP seguro y sistemas de negocio"
 
-#: home/templates/home/services/service_page.html:424
+#: home/templates/home/services/service_page.html:425
 msgid ""
 "Controlled, automated exchange of financial, operational, and inventory data "
 "across your core enterprise platforms."
@@ -781,11 +804,11 @@ msgstr ""
 "Intercambio controlado y automatizado de datos financieros, operativos y de "
 "inventario a través de tus principales plataformas empresariales."
 
-#: home/templates/home/services/service_page.html:430
+#: home/templates/home/services/service_page.html:431
 msgid "Unified marketing ecosystems"
 msgstr "Ecosistemas de marketing unificados"
 
-#: home/templates/home/services/service_page.html:434
+#: home/templates/home/services/service_page.html:435
 msgid ""
 "Seamless data pipelines connecting advertising, analytics, email campaigns, "
 "and automated marketing reporting tools."
@@ -793,11 +816,11 @@ msgstr ""
 "Pipelines de datos fluidos que conectan publicidad, analítica, campañas de "
 "correo y herramientas de reportes de marketing automatizados."
 
-#: home/templates/home/services/service_page.html:440
+#: home/templates/home/services/service_page.html:441
 msgid "Custom API engineering"
 msgstr "Ingeniería de APIs personalizadas"
 
-#: home/templates/home/services/service_page.html:444
+#: home/templates/home/services/service_page.html:445
 msgid ""
 "Purpose-built, high-performing APIs that allow your proprietary apps and "
 "external services to communicate safely under strict protocols."
@@ -806,11 +829,99 @@ msgstr ""
 "aplicaciones propietarias y servicios externos comunicarse de forma segura "
 "bajo estrictos protocolos."
 
-#: home/templates/home/services/service_page.html:464
+#: home/templates/home/services/service_page.html:473
+#, fuzzy
+#| msgid "A structured development process"
+msgid "A Structured Data Engineering Process"
+msgstr "Un proceso estructurado de ingeniería de datos"
+
+#: home/templates/home/services/service_page.html:477
+msgid ""
+"We design each solution around your data sources, operational requirements, "
+"and business decisions, from initial assessment through production "
+"monitoring."
+msgstr ""
+"Diseñamos cada solución a partir de tus fuentes de información, requisitos "
+"operativos y decisiones de negocio, desde la evaluación inicial hasta el "
+"monitoreo en producción."
+
+#: home/templates/home/services/service_page.html:493
+msgid "Discovery and Business Goals"
+msgstr "Descubrimiento y objetivos de negocio"
+
+#: home/templates/home/services/service_page.html:497
+msgid ""
+"We identify the decisions, reports, and operational processes the data "
+"solution must support."
+msgstr ""
+"Identificamos las decisiones, los reportes y los procesos operativos que "
+"debe respaldar la solución de datos."
+
+#: home/templates/home/services/service_page.html:510
+msgid "Data Source Assessment"
+msgstr "Evaluación de las fuentes de datos"
+
+#: home/templates/home/services/service_page.html:514
+msgid ""
+"We review databases, APIs, applications, files, data ownership, update "
+"frequency, and existing quality issues."
+msgstr ""
+"Revisamos bases de datos, APIs, aplicaciones, archivos, responsables, "
+"frecuencia de actualización y problemas de calidad existentes."
+
+#: home/templates/home/services/service_page.html:527
+msgid "Architecture and Validation"
+msgstr "Arquitectura y validación"
+
+#: home/templates/home/services/service_page.html:531
+msgid ""
+"We define the minimum viable architecture and validate critical integrations "
+"before implementing the complete workflow."
+msgstr ""
+"Definimos la arquitectura mínima necesaria y validamos las integraciones "
+"críticas antes de implementar el flujo completo."
+
+#: home/templates/home/services/service_page.html:544
+msgid "Pipeline Implementation"
+msgstr "Implementación de pipelines"
+
+#: home/templates/home/services/service_page.html:548
+msgid ""
+"We build ingestion, validation, transformation, and delivery processes using "
+"maintainable and documented components."
+msgstr ""
+"Construimos procesos de ingesta, validación, transformación y entrega "
+"mediante componentes mantenibles y documentados."
+
+#: home/templates/home/services/service_page.html:561
+msgid "Quality and Observability"
+msgstr "Calidad y observabilidad"
+
+#: home/templates/home/services/service_page.html:565
+msgid ""
+"We add tests, execution logs, alerts, and recovery procedures to detect and "
+"investigate unexpected results."
+msgstr ""
+"Incorporamos pruebas, registros de ejecución, alertas y procedimientos de "
+"recuperación para detectar e investigar resultados inesperados."
+
+#: home/templates/home/services/service_page.html:578
+msgid "Deployment and Continuous Improvement"
+msgstr "Despliegue y mejora continua"
+
+#: home/templates/home/services/service_page.html:582
+msgid ""
+"We deploy the solution, transfer its documentation, and support its "
+"evolution as data sources and operational needs change."
+msgstr ""
+"Desplegamos la solución, entregamos su documentación y acompañamos su "
+"evolución cuando cambian las fuentes o las necesidades operativas."
+
+#: home/templates/home/services/service_page.html:597
 msgid "A structured development process"
 msgstr "Un proceso de desarrollo estructurado"
 
-#: home/templates/home/services/service_page.html:468
+#: home/templates/home/services/service_page.html:601
 msgid ""
 "We don't build for the sake of coding. Our workflow is structured to "
 "mitigate risks, validate ideas early, and ensure robust, production-ready "
@@ -820,11 +931,11 @@ msgstr ""
 "para mitigar riesgos, validar ideas rápidamente y asegurar sistemas robustos "
 "de inicio a fin."
 
-#: home/templates/home/services/service_page.html:478
+#: home/templates/home/services/service_page.html:617
 msgid "Discovery & alignment"
 msgstr "Descubrimiento y alineación"
 
-#: home/templates/home/services/service_page.html:481
+#: home/templates/home/services/service_page.html:621
 msgid ""
 "We target the real business problem and define the impact metrics we want to "
 "improve before recommending any technical solution."
@@ -832,11 +943,11 @@ msgstr ""
 "Identificamos el problema de negocio real y definimos la métrica de impacto "
 "que queremos mejorar antes de proponer cualquier solución técnica."
 
-#: home/templates/home/services/service_page.html:488
+#: home/templates/home/services/service_page.html:634
 msgid "Simplified requirements"
 msgstr "Requerimientos simplificados"
 
-#: home/templates/home/services/service_page.html:491
+#: home/templates/home/services/service_page.html:638
 msgid ""
 "We distill technical complexity. We outline requirements focused on solving "
 "the core challenge, keeping the product intuitive and free of unnecessary "
@@ -846,11 +957,11 @@ msgstr ""
 "resolver el problema central, evitando funciones innecesarias que "
 "entorpezcan la adopción del usuario."
 
-#: home/templates/home/services/service_page.html:498
+#: home/templates/home/services/service_page.html:651
 msgid "Solutions Lab prototyping"
 msgstr "Prototipado en el Solutions Lab"
 
-#: home/templates/home/services/service_page.html:501
+#: home/templates/home/services/service_page.html:655
 msgid ""
 "We test and validate technology viability using fast, functional prototypes "
 "and live demos before committing resources to final development."
@@ -859,11 +970,11 @@ msgstr ""
 "prototipos funcionales rápidos antes de comprometer recursos en el "
 "desarrollo final."
 
-#: home/templates/home/services/service_page.html:508
+#: home/templates/home/services/service_page.html:668
 msgid "Bulletproof development"
 msgstr "Ingeniería a prueba de fallos"
 
-#: home/templates/home/services/service_page.html:511
+#: home/templates/home/services/service_page.html:672
 msgid ""
 "We program the core Django and Python architecture following strict "
 "corporate standards for security, data redundancy, and high performance."
@@ -871,11 +982,11 @@ msgstr ""
 "Desarrollamos la arquitectura core en Django y Python bajo las mejores "
 "prácticas de seguridad, redundancia de datos y rendimiento corporativo."
 
-#: home/templates/home/services/service_page.html:518
+#: home/templates/home/services/service_page.html:685
 msgid "Testing & interactive documentation"
 msgstr "Pruebas y documentación interactiva"
 
-#: home/templates/home/services/service_page.html:521
+#: home/templates/home/services/service_page.html:689
 msgid ""
 "We run rigorous quality assurance tests and structure clean, accessible "
 "documentation so your team can understand and scale the platform "
@@ -885,11 +996,11 @@ msgstr ""
 "documentación clara para que tu equipo pueda operar y hacer crecer el "
 "sistema con total autonomía."
 
-#: home/templates/home/services/service_page.html:528
+#: home/templates/home/services/service_page.html:702
 msgid "Infinite partnership & support"
 msgstr "Alianza infinita y soporte"
 
-#: home/templates/home/services/service_page.html:531
+#: home/templates/home/services/service_page.html:706
 msgid ""
 "We safely deploy the solution and proactively support its evolution, giving "
 "decision-makers absolute peace of mind."
@@ -897,15 +1008,33 @@ msgstr ""
 "Desplegamos el sistema de manera segura y te acompañamos proactivamente en "
 "su evolución, asegurando que los tomadores de decisiones duerman tranquilos."
 
-#: home/templates/home/services/service_page.html:546
+#: home/templates/home/services/service_page.html:728
 msgid "Why work with Cooltimedia?"
 msgstr "¿Por qué trabajar con Cooltimedia?"
 
-#: home/templates/home/services/service_page.html:550
+#: home/templates/home/services/service_page.html:737
+msgid "A Data Engineering Partner for Companies in Panama"
+msgstr "Un socio de ingeniería de datos para empresas en Panamá"
+
+#: home/templates/home/services/service_page.html:741
+msgid ""
+"We combine data engineering, Python software development, and API "
+"integration to turn fragmented information into reliable operational "
+"infrastructure."
+msgstr "Combinamos ingeniería de datos, desarrollo de software con Python e integración de APIs para convertir información fragmentada en infraestructura operativa confiable."
+
+#: home/templates/home/services/service_page.html:745
+msgid ""
+"As a specialized boutique partner, we provide direct technical collaboration "
+"and clear ownership from architecture and implementation through production "
+"monitoring."
+msgstr "Como socio técnico especializado, ofrecemos colaboración directa y responsabilidades claras desde la arquitectura y la implementación hasta el monitoreo en producción."
+
+#: home/templates/home/services/service_page.html:754
 msgid "Independent by design. Systematically reliable."
 msgstr "Independientes por diseño. Sistemáticamente confiables."
 
-#: home/templates/home/services/service_page.html:554
+#: home/templates/home/services/service_page.html:758
 msgid ""
 "At Cooltimedia, we combine software engineering, process automation, and "
 "data infrastructure to eliminate operational chaos and build systems you can "
@@ -915,7 +1044,7 @@ msgstr ""
 "procesos e infraestructura de datos para eliminar el caos operativo y "
 "construir sistemas que te permitan dormir tranquilo."
 
-#: home/templates/home/services/service_page.html:557
+#: home/templates/home/services/service_page.html:762
 msgid ""
 "We operate as a highly specialized boutique studio, ensuring institutional "
 "reliability with direct expert execution."
@@ -923,11 +1052,53 @@ msgstr ""
 "Operamos como un estudio boutique altamente especializado, garantizando "
 "solidez institucional con ejecución directa de expertos."
 
-#: home/templates/home/services/service_page.html:570
+#: home/templates/home/services/service_page.html:780
+msgid "Business-Driven Data Architecture"
+msgstr "Arquitectura de datos orientada al negocio"
+
+#: home/templates/home/services/service_page.html:784
+msgid ""
+"We begin with the decisions, reports, and operational processes your company "
+"needs to support before selecting platforms or designing pipelines."
+msgstr "Comenzamos por las decisiones, los reportes y los procesos operativos que tu empresa necesita respaldar antes de seleccionar plataformas o diseñar pipelines."
+
+#: home/templates/home/services/service_page.html:794
+msgid "Software and Data Engineering Combined"
+msgstr "Software e ingeniería de datos integrados"
+
+#: home/templates/home/services/service_page.html:798
+msgid ""
+"Our experience with Python, backend systems, APIs, and data pipelines allows "
+"us to connect operational applications with analytics infrastructure."
+msgstr "Nuestra experiencia con Python, sistemas backend, APIs y pipelines de datos nos permite conectar aplicaciones operativas con infraestructura analítica."
+
+#: home/templates/home/services/service_page.html:808
+msgid "Direct Expert Collaboration"
+msgstr "Colaboración directa con especialistas"
+
+#: home/templates/home/services/service_page.html:812
+msgid ""
+"You collaborate directly with the specialist responsible for the "
+"architecture and implementation, reducing handoffs and keeping technical "
+"decisions clear."
+msgstr "Colaboras directamente con el especialista responsable de la arquitectura y la implementación, reduciendo intermediarios y manteniendo claras las decisiones técnicas."
+
+#: home/templates/home/services/service_page.html:822
+msgid "Observable and Documented Systems"
+msgstr "Sistemas observables y documentados"
+
+#: home/templates/home/services/service_page.html:826
+msgid ""
+"We include validation rules, execution logs, monitoring, and practical "
+"documentation so your team can understand, operate, and evolve the data "
+"solution."
+msgstr "Incluimos reglas de validación, registros de ejecución, monitoreo y documentación práctica para que tu equipo pueda comprender, operar y evolucionar la solución de datos."
+
+#: home/templates/home/services/service_page.html:843
 msgid "Business-first engineering"
 msgstr "Ingeniería enfocada en el negocio"
 
-#: home/templates/home/services/service_page.html:574
+#: home/templates/home/services/service_page.html:847
 msgid ""
 "We start by understanding your goals, workflows, and operational "
 "constraints. Technology must earn its place by solving a concrete business "
@@ -937,11 +1108,11 @@ msgstr ""
 "restricciones operativas. La tecnología debe justificar su existencia "
 "resolviendo un problema real."
 
-#: home/templates/home/services/service_page.html:584
+#: home/templates/home/services/service_page.html:857
 msgid "Validated technical edge"
 msgstr "Vanguardia técnica validada"
 
-#: home/templates/home/services/service_page.html:588
+#: home/templates/home/services/service_page.html:861
 msgid ""
 "Through our Solutions Lab, we actively research and safely integrate "
 "advanced tools and AI, ensuring your business gets modern, fully tested "
@@ -951,11 +1122,11 @@ msgstr ""
 "avanzadas e inteligencia artificial de forma segura, asegurando soluciones "
 "modernas pero completamente probadas."
 
-#: home/templates/home/services/service_page.html:598
+#: home/templates/home/services/service_page.html:871
 msgid "Direct expert collaboration"
 msgstr "Colaboración directa con expertos"
 
-#: home/templates/home/services/service_page.html:602
+#: home/templates/home/services/service_page.html:875
 msgid ""
 "You work directly with the principal specialist designing and developing "
 "your solution. We eliminate unnecessary management layers to deliver real, "
@@ -965,11 +1136,11 @@ msgstr ""
 "sistema. Eliminamos las capas intermedias de gestión para ofrecerte una "
 "alianza real, directa y transparente."
 
-#: home/templates/home/services/service_page.html:612
+#: home/templates/home/services/service_page.html:885
 msgid "Robust & documented systems"
 msgstr "Sistemas robustos y documentados"
 
-#: home/templates/home/services/service_page.html:616
+#: home/templates/home/services/service_page.html:889
 msgid ""
 "We build systems under our strict 'No Doc, No Deploy' standard. Your "
 "business gains a clean, secure, and maintainable tech asset, fully "
@@ -981,15 +1152,15 @@ msgstr ""
 "completamente documentado para que nunca dependas de un solo programador y "
 "puedas escalar libremente."
 
-#: home/templates/home/services/service_page.html:637
+#: home/templates/home/services/service_page.html:913
 msgid "Frequently asked questions"
 msgstr "Preguntas frecuentes"
 
-#: home/templates/home/services/service_page.html:674
+#: home/templates/home/services/service_page.html:950
 msgid "Let's discuss the operational challenge you need to solve. "
 msgstr "Conversemos sobre el reto que necesita resolver."
 
-#: home/templates/home/services/service_page.html:678
+#: home/templates/home/services/service_page.html:954
 msgid ""
 "Whether you are looking to remove a small bottleneck that eats up your time "
 "or develop a robust operational platform, I can help you outline a practical "
@@ -999,17 +1170,17 @@ msgstr ""
 "desarrollar una plataforma operativa de mayor alcance, puedo ayudarle a "
 "definir un próximo paso práctico."
 
-#: home/templates/home/services/service_page.html:689
-#: home/templates/home/services/services_page.html:344
+#: home/templates/home/services/service_page.html:966
+#: home/templates/home/services/services_page.html:347
 msgid "Let’s talk on WhatsApp"
 msgstr "Conversemos por WhatsApp"
 
-#: home/templates/home/services/service_page.html:696
-#: home/templates/home/services/services_page.html:366
+#: home/templates/home/services/service_page.html:974
+#: home/templates/home/services/services_page.html:370
 msgid "Send me an email"
 msgstr "Contactar por correo"
 
-#: home/templates/home/services/services_page.html:54
+#: home/templates/home/services/services_page.html:56
 msgid ""
 "Python, Django, automation, and data engineering for critical business "
 "systems."
@@ -1017,32 +1188,32 @@ msgstr ""
 "Python, Django, automatización e ingeniería de datos para sistemas "
 "empresariales críticos."
 
-#: home/templates/home/services/services_page.html:75
+#: home/templates/home/services/services_page.html:77
 msgid "Available services"
 msgstr "Servicios disponibles"
 
-#: home/templates/home/services/services_page.html:235
+#: home/templates/home/services/services_page.html:237
 #, python-format
 msgid "View details about %(service_title)s"
 msgstr "Ver detalles sobre %(service_title)s"
 
-#: home/templates/home/services/services_page.html:245
+#: home/templates/home/services/services_page.html:247
 msgid "View service"
 msgstr "Ver servicio"
 
-#: home/templates/home/services/services_page.html:270
+#: home/templates/home/services/services_page.html:272
 msgid "No services have been published yet."
 msgstr "Aún no se han publicado servicios."
 
-#: home/templates/home/services/services_page.html:289
+#: home/templates/home/services/services_page.html:291
 msgid "Flexible collaboration"
 msgstr "Colaboración flexible"
 
-#: home/templates/home/services/services_page.html:293
+#: home/templates/home/services/services_page.html:295
 msgid "Targeted improvements or full-scale engineering projects"
 msgstr "Mejoras puntuales o proyectos de ingeniería de mayor alcance"
 
-#: home/templates/home/services/services_page.html:299
+#: home/templates/home/services/services_page.html:301
 msgid ""
 "We help you eliminate specific productivity bottlenecks, optimize legacy "
 "systems, or develop full-scale platforms to automate critical business "
@@ -1056,13 +1227,13 @@ msgstr ""
 "el alcance de cada colaboración siempre comienza resolviendo el problema que "
 "genera el mayor impacto práctico y directo para tu organización."
 
-#: home/templates/home/services/services_page.html:320
+#: home/templates/home/services/services_page.html:322
 #, fuzzy
 #| msgid "Let's discuss the challenge you need to solve."
 msgid "Let’s discuss the challenge you need to solve."
 msgstr "Conversemos sobre el desafío operativo que necesitas resolver hoy."
 
-#: home/templates/home/services/services_page.html:324
+#: home/templates/home/services/services_page.html:326
 msgid ""
 "Whether you need to remove a small productivity bottleneck or develop a "
 "larger operational platform, I can help you define a practical next step."
@@ -1071,15 +1242,15 @@ msgstr ""
 "o desarrollar una plataforma operativa robusta, puedo ayudarte a definir una "
 "solución práctica y directa."
 
-#: home/templates/home/services/services_page.html:375
+#: home/templates/home/services/services_page.html:379
 msgid "Based in Panama"
 msgstr "Con base en Panamá"
 
-#: home/templates/home/services/services_page.html:380
+#: home/templates/home/services/services_page.html:384
 msgid "Bilingual support in English and Spanish"
 msgstr "Atención bilingüe en inglés y español"
 
-#: home/templates/home/services/services_page.html:385
+#: home/templates/home/services/services_page.html:389
 msgid "Direct collaboration with an independent specialist"
 msgstr "Colaboración directa con un especialista independiente"
 
@@ -1125,7 +1296,7 @@ msgid "Smart Accounting Demo"
 msgstr "Demo de contabilidad inteligente"
 
 #: home/templates/home/solutions/solutions_page.html:109
-#: home/templates/home/solutions/solutions_page.html:306
+#: home/templates/home/solutions/solutions_page.html:302
 msgid "Live Demo"
 msgstr "Demo en vivo"
 
@@ -1197,35 +1368,31 @@ msgid "Workflow Orchestration"
 msgstr "Orquestación de flujos de trabajo"
 
 #: home/templates/home/solutions/solutions_page.html:169
-#: home/templates/home/solutions/solutions_page.html:289
+#: home/templates/home/solutions/solutions_page.html:285
 msgid "Explore System Architecture"
 msgstr "Explorar la arquitectura del sistema"
 
-#: home/templates/home/solutions/solutions_page.html:174
-msgid "Explore the Demo"
-msgstr "Explorar la demo"
-
-#: home/templates/home/solutions/solutions_page.html:191
+#: home/templates/home/solutions/solutions_page.html:187
 msgid "Reduced Wait Perception"
 msgstr "Menor percepción del tiempo de espera"
 
-#: home/templates/home/solutions/solutions_page.html:194
+#: home/templates/home/solutions/solutions_page.html:190
 msgid "Omnichannel Tracking"
 msgstr "Seguimiento omnicanal"
 
-#: home/templates/home/solutions/solutions_page.html:197
+#: home/templates/home/solutions/solutions_page.html:193
 msgid "Capacity Analytics"
 msgstr "Análisis de capacidad"
 
-#: home/templates/home/solutions/solutions_page.html:203
+#: home/templates/home/solutions/solutions_page.html:199
 msgid "Smart Queue"
 msgstr "Sistema inteligente de"
 
-#: home/templates/home/solutions/solutions_page.html:204
+#: home/templates/home/solutions/solutions_page.html:200
 msgid "Management System."
 msgstr "gestión de filas."
 
-#: home/templates/home/solutions/solutions_page.html:207
+#: home/templates/home/solutions/solutions_page.html:203
 msgid ""
 "This MVP demonstrates a modern digital ecosystem designed to eliminate "
 "physical bottlenecks. We simulate the entire lifecycle of a service "
@@ -1236,35 +1403,35 @@ msgstr ""
 "vida de una interacción de servicio, desde kioscos de autoservicio hasta la "
 "coordinación del personal en tiempo real."
 
-#: home/templates/home/solutions/solutions_page.html:219
+#: home/templates/home/solutions/solutions_page.html:215
 msgid "Self-service kiosk & ticket generation"
 msgstr "Kiosco de autoservicio y generación de turnos"
 
-#: home/templates/home/solutions/solutions_page.html:223
+#: home/templates/home/solutions/solutions_page.html:219
 msgid "Service-specific prioritization logic"
 msgstr "Lógica de priorización específica por servicio"
 
-#: home/templates/home/solutions/solutions_page.html:227
+#: home/templates/home/solutions/solutions_page.html:223
 msgid "QR-based mobile ticket tracking"
 msgstr "Seguimiento móvil del turno mediante QR"
 
-#: home/templates/home/solutions/solutions_page.html:233
+#: home/templates/home/solutions/solutions_page.html:229
 msgid "Real-time staff control dashboard"
 msgstr "Panel de control del personal en tiempo real"
 
-#: home/templates/home/solutions/solutions_page.html:237
+#: home/templates/home/solutions/solutions_page.html:233
 msgid "Automatic call retry algorithms"
 msgstr "Algoritmos automáticos de reintento de llamadas"
 
-#: home/templates/home/solutions/solutions_page.html:241
+#: home/templates/home/solutions/solutions_page.html:237
 msgid "Public display visibility"
 msgstr "Visualización en pantallas públicas"
 
-#: home/templates/home/solutions/solutions_page.html:248
+#: home/templates/home/solutions/solutions_page.html:244
 msgid "How the System Works"
 msgstr "Cómo funciona el sistema"
 
-#: home/templates/home/solutions/solutions_page.html:254
+#: home/templates/home/solutions/solutions_page.html:250
 msgid ""
 "<strong class=\"text-slate-900\">Request:</strong> Customers generate a "
 "ticket via kiosk with real-time wait estimates."
@@ -1272,7 +1439,7 @@ msgstr ""
 "<strong class=\"text-slate-900\">Solicitud:</strong> Los clientes generan un "
 "turno desde el kiosco con estimaciones del tiempo de espera en tiempo real."
 
-#: home/templates/home/solutions/solutions_page.html:263
+#: home/templates/home/solutions/solutions_page.html:259
 msgid ""
 "<strong class=\"text-slate-900\">Orchestrate:</strong> Staff call and manage "
 "sessions from a live WebSocket-powered dashboard."
@@ -1280,7 +1447,7 @@ msgstr ""
 "<strong class=\"text-slate-900\">Coordinación:</strong> El personal llama y "
 "gestiona las sesiones desde un panel en vivo basado en WebSockets."
 
-#: home/templates/home/solutions/solutions_page.html:272
+#: home/templates/home/solutions/solutions_page.html:268
 msgid ""
 "<strong class=\"text-slate-900\">Track:</strong> Customers monitor their "
 "status on mobile via QR, reducing lobby anxiety."
@@ -1289,7 +1456,7 @@ msgstr ""
 "consultan el estado de su turno desde el móvil mediante QR, reduciendo la "
 "incertidumbre en la sala de espera."
 
-#: home/templates/home/solutions/solutions_page.html:281
+#: home/templates/home/solutions/solutions_page.html:277
 msgid ""
 "<strong>Impact:</strong> Keep advancing your efforts to <strong>serve your "
 "customers better</strong>, with statistics and features designed around "
@@ -1299,31 +1466,31 @@ msgstr ""
 "<strong>atender mejor a tus clientes</strong>, con estadísticas y funciones "
 "diseñadas en torno a sus necesidades."
 
-#: home/templates/home/solutions/solutions_page.html:299
+#: home/templates/home/solutions/solutions_page.html:295
 msgid "Smart Queue Dashboard"
 msgstr "Panel de gestión inteligente de filas"
 
-#: home/templates/home/solutions/solutions_page.html:321
+#: home/templates/home/solutions/solutions_page.html:317
 msgid "Why Engineering"
 msgstr "Por qué la ingeniería"
 
-#: home/templates/home/solutions/solutions_page.html:322
+#: home/templates/home/solutions/solutions_page.html:318
 msgid "Locally"
 msgstr "local"
 
-#: home/templates/home/solutions/solutions_page.html:323
+#: home/templates/home/solutions/solutions_page.html:319
 msgid "Matters."
 msgstr "importa."
 
-#: home/templates/home/solutions/solutions_page.html:326
+#: home/templates/home/solutions/solutions_page.html:322
 msgid "Technology should adapt to your department, not the other way around."
 msgstr "La tecnología debe adaptarse a las necesidades de tu departamento."
 
-#: home/templates/home/solutions/solutions_page.html:334
+#: home/templates/home/solutions/solutions_page.html:330
 msgid "Seamless Integration"
 msgstr "Integración fluida"
 
-#: home/templates/home/solutions/solutions_page.html:336
+#: home/templates/home/solutions/solutions_page.html:332
 msgid ""
 "We build the \"glue\" between your existing ERPs, CRMs, and legacy "
 "databases, ensuring data flows without manual friction."
@@ -1331,11 +1498,11 @@ msgstr ""
 "Construimos la conexión entre tus ERP, CRM y bases de datos heredadas, "
 "asegurando que la información fluya de forma integrada y eficiente."
 
-#: home/templates/home/solutions/solutions_page.html:346
+#: home/templates/home/solutions/solutions_page.html:342
 msgid "Departmental Productivity"
 msgstr "Productividad por departamento"
 
-#: home/templates/home/solutions/solutions_page.html:348
+#: home/templates/home/solutions/solutions_page.html:344
 msgid ""
 "Custom tools designed for the specific needs of your Accounting, Logistics, "
 "or Sales teams, reducing burnout and human error."
@@ -1344,11 +1511,11 @@ msgstr ""
 "equipos de Contabilidad, Logística o Ventas, reduciendo la carga operativa y "
 "los errores humanos."
 
-#: home/templates/home/solutions/solutions_page.html:358
+#: home/templates/home/solutions/solutions_page.html:354
 msgid "Local Compliance"
 msgstr "Cumplimiento local"
 
-#: home/templates/home/solutions/solutions_page.html:360
+#: home/templates/home/solutions/solutions_page.html:356
 msgid ""
 "Built in Panama for Panama. We understand the local tax structures, banking "
 "regulations, and business culture nuances."
@@ -1357,19 +1524,19 @@ msgstr ""
 "locales, las regulaciones bancarias y las particularidades de la cultura "
 "empresarial."
 
-#: home/templates/home/solutions/solutions_page.html:374
+#: home/templates/home/solutions/solutions_page.html:370
 msgid "Frequently Asked"
 msgstr "Preguntas"
 
-#: home/templates/home/solutions/solutions_page.html:375
+#: home/templates/home/solutions/solutions_page.html:371
 msgid "Questions"
 msgstr "frecuentes"
 
-#: home/templates/home/solutions/solutions_page.html:380
+#: home/templates/home/solutions/solutions_page.html:376
 msgid "Are these third-party software products you resell?"
 msgstr "¿Son productos de software de terceros que revenden?"
 
-#: home/templates/home/solutions/solutions_page.html:384
+#: home/templates/home/solutions/solutions_page.html:380
 msgid ""
 "No. Every Proof of Concept (PoC) in this Lab was designed and developed from "
 "scratch by Cooltimedia. We are not resellers; we are engineers. These demos "
@@ -1381,13 +1548,13 @@ msgstr ""
 "ingenieros. Estas demos muestran la calidad de la lógica y el diseño que "
 "podemos construir específicamente para tu empresa."
 
-#: home/templates/home/solutions/solutions_page.html:394
+#: home/templates/home/solutions/solutions_page.html:390
 msgid ""
 "Can the Smart Accounting engine be integrated with my SAP or QuickBooks?"
 msgstr ""
 "¿Se puede integrar el motor de Contabilidad Inteligente con SAP o QuickBooks?"
 
-#: home/templates/home/solutions/solutions_page.html:398
+#: home/templates/home/solutions/solutions_page.html:394
 msgid ""
 "Yes. Because we built the engine from the ground up, we can create custom "
 "API connectors to sync extracted data directly into your existing ERP or "
@@ -1397,11 +1564,11 @@ msgstr ""
 "medida para sincronizar los datos extraídos directamente con tu ERP o "
 "software contable existente, sin intervención manual."
 
-#: home/templates/home/solutions/solutions_page.html:408
+#: home/templates/home/solutions/solutions_page.html:404
 msgid "What happens if my document structure changes?"
 msgstr "¿Qué sucede si cambia la estructura de mis documentos?"
 
-#: home/templates/home/solutions/solutions_page.html:412
+#: home/templates/home/solutions/solutions_page.html:408
 msgid ""
 "Our architecture is modular. Unlike rigid \"off-the-shelf\" software, our "
 "engine is built to be adaptable. We can quickly update the extraction logic "
@@ -1417,11 +1584,11 @@ msgstr ""
 "interrupciones y que tus datos permanezcan dentro de un entorno privado y "
 "controlado, sincronizado con la evolución del entorno fiscal."
 
-#: home/templates/home/solutions/solutions_page.html:426
+#: home/templates/home/solutions/solutions_page.html:422
 msgid "Want to see a custom PoC for your company?"
 msgstr "¿Quieres ver una PoC personalizada para tu empresa?"
 
-#: home/templates/home/solutions/solutions_page.html:429
+#: home/templates/home/solutions/solutions_page.html:425
 msgid ""
 "Let's discuss your department's specific friction in a 15-min technical "
 "session."
@@ -1429,7 +1596,7 @@ msgstr ""
 "Conversemos sobre las necesidades específicas de tu departamento en una "
 "sesión técnica de 15 minutos."
 
-#: home/templates/home/solutions/solutions_page.html:432
+#: home/templates/home/solutions/solutions_page.html:435
 msgid "Book a Quick Demo"
 msgstr "Agendar una demo rápida"
 
@@ -1578,7 +1745,7 @@ msgid "Create your own"
 msgstr "Crea el tuyo"
 
 #: mvp_gifts/templates/gifts/archive_code.html:8
-#: mvp_gifts/templates/gifts/public_gift_profile.html:326
+#: mvp_gifts/templates/gifts/public_gift_profile.html:330
 msgid "Want your own gift profile?"
 msgstr "¿Quieres tu propio perfil de regalos?"
 
@@ -1594,24 +1761,27 @@ msgstr ""
 msgid "Create my profile"
 msgstr "Crear mi perfil"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:9
+#: mvp_gifts/templates/gifts/public_gift_profile.html:8
+#: mvp_gifts/templates/gifts/public_gift_profile.html:10
+#: mvp_gifts/templates/gifts/public_gift_profile.html:21
 msgid "Gift Profile"
 msgstr "Perfil de regalos"
 
 #: mvp_gifts/templates/gifts/public_gift_profile.html:11
+#: mvp_gifts/templates/gifts/public_gift_profile.html:22
 msgid "Take a look at my gift ideas, sizes, and favorite preferences here!"
 msgstr ""
 "¡Echa un vistazo a mis ideas para regalos, tamaños y preferencias aquí!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:66
+#: mvp_gifts/templates/gifts/public_gift_profile.html:70
 msgid "Private & curated guide"
 msgstr "Guía privada y personalizada"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:87
+#: mvp_gifts/templates/gifts/public_gift_profile.html:91
 msgid "This event has passed"
 msgstr "Este evento ya pasó"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:90
+#: mvp_gifts/templates/gifts/public_gift_profile.html:94
 #, python-format
 msgid ""
 "This gift profile is no longer available because the celebration date has "
@@ -1620,28 +1790,28 @@ msgstr ""
 "Este perfil de regalos ya no está disponible porque la fecha de la "
 "celebración ya pasó. ¡Muchas gracias por querer celebrar a %(name)s!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:100
+#: mvp_gifts/templates/gifts/public_gift_profile.html:104
 msgid "Let's celebrate!"
 msgstr "¡A celebrar!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:109
+#: mvp_gifts/templates/gifts/public_gift_profile.html:113
 #, python-format
 msgid "Event date: %(date_str)s"
 msgstr "Fecha del evento: %(date_str)s"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:117
+#: mvp_gifts/templates/gifts/public_gift_profile.html:121
 msgid "Explore gift guide"
 msgstr "Explorar guía de regalos"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:138
+#: mvp_gifts/templates/gifts/public_gift_profile.html:142
 msgid "Your browser does not support the video tag."
 msgstr "Tu navegador no soporta la etiqueta de video."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:147
+#: mvp_gifts/templates/gifts/public_gift_profile.html:151
 msgid "Before choosing a gift"
 msgstr "Antes de elegir un regalo"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:150
+#: mvp_gifts/templates/gifts/public_gift_profile.html:154
 msgid ""
 "This profile includes useful details, preferences, and gift ideas so you can "
 "choose something more personal and avoid repeated gifts."
@@ -1649,31 +1819,31 @@ msgstr ""
 "Este perfil incluye detalles útiles, preferencias e ideas de regalos para "
 "que puedas elegir algo más personal y evitar regalos repetidos."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:156
+#: mvp_gifts/templates/gifts/public_gift_profile.html:160
 msgid "Preferences"
 msgstr "Preferencias"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:157
+#: mvp_gifts/templates/gifts/public_gift_profile.html:161
 msgid "Helpful details to keep in mind."
 msgstr "Detalles útiles a tener en cuenta."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:164
+#: mvp_gifts/templates/gifts/public_gift_profile.html:168
 msgid "What to avoid"
 msgstr "Qué evitar"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:179
+#: mvp_gifts/templates/gifts/public_gift_profile.html:183
 msgid "What I love"
 msgstr "Lo que me encanta"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:194
+#: mvp_gifts/templates/gifts/public_gift_profile.html:198
 msgid "Useful details"
 msgstr "Detalles útiles"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:218
+#: mvp_gifts/templates/gifts/public_gift_profile.html:222
 msgid "Things that would make me smile"
 msgstr "Cosas que me harían sonreír"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:223
+#: mvp_gifts/templates/gifts/public_gift_profile.html:227
 msgid ""
 "These are specific items I've carefully picked and would be absolutely "
 "thrilled to receive. Tap to reserve one and keep the surprise alive!"
@@ -1681,43 +1851,43 @@ msgstr ""
 "Estos son artículos específicos que he elegido cuidadosamente y me haría "
 "mucha ilusión recibir. ¡Toca para reservar uno y mantener viva la sorpresa!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:256
+#: mvp_gifts/templates/gifts/public_gift_profile.html:260
 msgid "Available"
 msgstr "Disponible"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:260
+#: mvp_gifts/templates/gifts/public_gift_profile.html:264
 msgid "Reserved"
 msgstr "Reservado"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:276
+#: mvp_gifts/templates/gifts/public_gift_profile.html:280
 msgid "Est. Price:"
 msgstr "Precio est.:"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:281
+#: mvp_gifts/templates/gifts/public_gift_profile.html:285
 msgid "Size:"
 msgstr "Tamaño/Talla:"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:289
+#: mvp_gifts/templates/gifts/public_gift_profile.html:293
 msgid "Reserve this gift"
 msgstr "Reservar este regalo"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:293
+#: mvp_gifts/templates/gifts/public_gift_profile.html:297
 msgid "Someone's got this!"
 msgstr "¡Ya lo reservaron!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:299
+#: mvp_gifts/templates/gifts/public_gift_profile.html:303
 msgid "View shop link"
 msgstr "Ver enlace de la tienda"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:310
+#: mvp_gifts/templates/gifts/public_gift_profile.html:314
 msgid "No gift ideas have been listed yet."
 msgstr "Aún no se han añadido ideas de regalos."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:322
+#: mvp_gifts/templates/gifts/public_gift_profile.html:326
 msgid "Create Your Own"
 msgstr "Crea el tuyo"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:330
+#: mvp_gifts/templates/gifts/public_gift_profile.html:334
 msgid ""
 "Create a unique link with your preferences, ideas, and details so others can "
 "get your gifts right."
@@ -1725,7 +1895,7 @@ msgstr ""
 "Crea un enlace único con tus preferencias, ideas y detalles para que otros "
 "puedan acertar con tus regalos."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:334
+#: mvp_gifts/templates/gifts/public_gift_profile.html:338
 msgid ""
 "We are currently putting the finishing touches on our platform. Join our "
 "early access waitlist today, and we will notify you by email as soon as "
@@ -1736,65 +1906,65 @@ msgstr ""
 "correo electrónico tan pronto como se abra el registro público, para que "
 "puedas crear tu perfil ideal."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:347
+#: mvp_gifts/templates/gifts/public_gift_profile.html:351
 msgid "Enter your email address"
 msgstr "Ingresa tu dirección de correo electrónico."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:357
-#: mvp_gifts/templates/gifts/public_gift_profile.html:574
-#: mvp_gifts/templates/gifts/public_gift_profile.html:581
+#: mvp_gifts/templates/gifts/public_gift_profile.html:361
+#: mvp_gifts/templates/gifts/public_gift_profile.html:577
+#: mvp_gifts/templates/gifts/public_gift_profile.html:584
 msgid "Join the waitlist"
 msgstr "Únete a la lista de espera"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:369
+#: mvp_gifts/templates/gifts/public_gift_profile.html:373
 msgid "Powered by Cooltimedia"
 msgstr "Desarrollado por Cooltimedia"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:383
+#: mvp_gifts/templates/gifts/public_gift_profile.html:387
 msgid "Confirm Reservation"
 msgstr "Confirmar reserva"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:394
+#: mvp_gifts/templates/gifts/public_gift_profile.html:398
 msgid "You are reserving:"
 msgstr "Estás reservando:"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:396
+#: mvp_gifts/templates/gifts/public_gift_profile.html:400
 msgid "The creator won't see who reserved this until the day of the event."
 msgstr "El creador no verá quién reservó esto hasta el día del evento."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:401
+#: mvp_gifts/templates/gifts/public_gift_profile.html:405
 msgid "Your Name / Family Name"
 msgstr "Tu nombre / Apellido familiar"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:408
+#: mvp_gifts/templates/gifts/public_gift_profile.html:412
 msgid "Ej. Tía María o Familia Pérez"
 msgstr "Ej. Tía María o Familia Pérez"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:419
+#: mvp_gifts/templates/gifts/public_gift_profile.html:423
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:425
+#: mvp_gifts/templates/gifts/public_gift_profile.html:429
 msgid "Confirm"
 msgstr "Confirmar"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:482
+#: mvp_gifts/templates/gifts/public_gift_profile.html:485
 msgid "Processing..."
 msgstr "Procesando..."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:505
+#: mvp_gifts/templates/gifts/public_gift_profile.html:508
 msgid "Gift Reserved!"
 msgstr "¡Regalo reservado!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:548
+#: mvp_gifts/templates/gifts/public_gift_profile.html:551
 msgid "Procesando..."
 msgstr "Procesando..."
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:564
+#: mvp_gifts/templates/gifts/public_gift_profile.html:567
 msgid "You are on the list!"
 msgstr "¡Estás en la lista!"
 
-#: mvp_gifts/templates/gifts/public_gift_profile.html:567
+#: mvp_gifts/templates/gifts/public_gift_profile.html:570
 msgid "Thank you! We will email you as soon as your access is ready."
 msgstr ""
 "¡Gracias! Le enviaremos un correo electrónico tan pronto como su acceso esté "
@@ -2034,6 +2204,35 @@ msgid "Processing Logs"
 msgstr "Registros de procesamiento"
 
 #~ msgid ""
+#~ "Automated extraction, transformation, and secure delivery of operational "
+#~ "data, eliminating manual processing bottlenecks."
+#~ msgstr ""
+#~ "Extracción, transformación y entrega segura de datos operativos de forma "
+#~ "automatizada, eliminando cuellos de botella de procesamiento manual."
+
+#~ msgid "Centralized source of truth"
+#~ msgstr "Fuente única de verdad centralizada"
+
+#~ msgid "Bulletproof data quality"
+#~ msgstr "Calidad de datos a prueba de fallos"
+
+#~ msgid "Ready-for-decision modeling"
+#~ msgstr "Modelado de datos para toma de decisiones"
+
+#~ msgid ""
+#~ "Clean, deeply documented data models prepared for dependable dashboards, "
+#~ "strategic reporting, and seamless team adoption."
+#~ msgstr ""
+#~ "Modelos de datos limpios y profundamente documentados, preparados para "
+#~ "tableros confiables, reportes estratégicos y una adopción ágil del equipo."
+
+#~ msgid "Discuss a project"
+#~ msgstr "Conversemos sobre un proyecto"
+
+#~ msgid "Explore the Demo"
+#~ msgstr "Explorar la demo"
+
+#~ msgid ""
 #~ "I work directly with clients and can also join internal teams or software "
 #~ "companies as a specialist partner. My personal projects have also earned "
 #~ "awards in Panama, reflecting the initiative and care I bring to every "
@@ -2184,9 +2383,6 @@ msgstr "Registros de procesamiento"
 
 #~ msgid "Testing and QA"
 #~ msgstr "Pruebas y control de calidad"
-
-#~ msgid "Deployment and support"
-#~ msgstr "Despliegue y soporte"
 
 #~ msgid "Independent by design. Focused on measurable business outcomes."
 #~ msgstr ""

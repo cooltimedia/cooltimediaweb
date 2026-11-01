@@ -92,7 +92,7 @@
                     href="#contact-cooltimedia"
                     class="inline-flex items-center rounded-xl bg-slate-900 px-8 py-4 font-bold text-white shadow-lg shadow-slate-900/10 transition-all hover:-translate-y-0.5 hover:bg-emerald-700"
                 >
-                    {% translate "Discuss a project" %}
+                    {% translate "Request a Data Workflow Assessment" %}
 
                     <svg
                         class="ml-2 h-5 w-5"
@@ -312,37 +312,37 @@
                     </h3>
 
                     <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "Automated extraction, transformation, and secure delivery of operational data, eliminating manual processing bottlenecks." %}
+                        {% translate "Extract, validate, transform, and deliver operational data automatically, reducing repetitive processing and manual consolidation." %}
                     </p>
                 </article>
 
                 <article class="rounded-xl border border-slate-200/50 bg-white p-6 shadow-sm">
                     <h3 class="mb-2 font-bold text-emerald-700">
-                        {% translate "Centralized source of truth" %}
+                        {% translate "Centralized and Consistent Data" %}
                     </h3>
 
                     <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "Consolidate fragmented business databases into a single, secure, and controlled repository for dependable analysis." %}
+                        {% translate "Consolidate information from databases, applications, APIs, and files into a controlled repository for analysis and reporting." %}
                     </p>
                 </article>
 
                 <article class="rounded-xl border border-slate-200/50 bg-white p-6 shadow-sm">
                     <h3 class="mb-2 font-bold text-emerald-700">
-                        {% translate "Bulletproof data quality" %}
+                        {% translate "Data Quality and Observability" %}
                     </h3>
 
                     <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "Automated validation and continuous monitoring to detect and resolve corrupted, inconsistent, or duplicate information before it impacts decisions." %}
+                        {% translate "Apply validation rules, execution logs, and monitoring to detect incomplete, inconsistent, duplicated, or unexpected data." %}
                     </p>
                 </article>
 
                 <article class="rounded-xl border border-slate-200/50 bg-white p-6 shadow-sm">
                     <h3 class="mb-2 font-bold text-emerald-700">
-                        {% translate "Ready-for-decision modeling" %}
+                        {% translate "Data Models for Decision-Making" %}
                     </h3>
 
                     <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "Clean, deeply documented data models prepared for dependable dashboards, strategic reporting, and seamless team adoption." %}
+                        {% translate "Create documented data models that support consistent metrics, reliable dashboards, and operational reporting." %}
                     </p>
                 </article>
 
@@ -454,91 +454,272 @@
     </section>
     {% endif %}
 
-
     {# Development process #}
-    <section class="bg-white py-20">
+    <section
+        class="bg-white py-20"
+        aria-labelledby="service-process-title"
+    >
         <div class="mx-auto max-w-7xl px-4">
 
-            <div class="mx-auto mb-16 max-w-3xl text-center">
-            
-                <h2 class="mb-4 text-center text-2xl font-bold text-slate-900 sm:text-3xl">
-                    {% translate "A structured development process" %}
-                </h2>
+            {% if page.service_type == "data_engineering" %}
 
-                <p class="mt-3 mb-8 leading-relaxed text-slate-600">
-                    {% translate "We don't build for the sake of coding. Our workflow is structured to mitigate risks, validate ideas early, and ensure robust, production-ready systems from start to finish." %}
-                </p>
+                {# Data Engineering process #}
+                <div class="mx-auto mb-16 max-w-3xl text-center">
 
-            </div>
+                    <h2
+                        id="service-process-title"
+                        class="mb-4 text-center text-2xl font-bold text-slate-900 sm:text-3xl"
+                    >
+                        {% translate "A Structured Data Engineering Process" %}
+                    </h2>
 
-            <div class="relative grid grid-cols-1 gap-6 sm:grid-cols-3 lg:grid-cols-6">
-
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">01</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Discovery & alignment" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We target the real business problem and define the impact metrics we want to improve before recommending any technical solution." %}
+                    <p class="mt-3 mb-8 leading-relaxed text-slate-600">
+                        {% translate "We design each solution around your data sources, operational requirements, and business decisions, from initial assessment through production monitoring." %}
                     </p>
+
                 </div>
 
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">02</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Simplified requirements" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We distill technical complexity. We outline requirements focused on solving the core challenge, keeping the product intuitive and free of unnecessary bloat." %}
-                    </p>
+                <div class="relative grid grid-cols-1 gap-6 sm:grid-cols-3 lg:grid-cols-6">
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            01
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Discovery and Business Goals" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We identify the decisions, reports, and operational processes the data solution must support." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            02
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Data Source Assessment" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We review databases, APIs, applications, files, data ownership, update frequency, and existing quality issues." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            03
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Architecture and Validation" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We define the minimum viable architecture and validate critical integrations before implementing the complete workflow." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            04
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Pipeline Implementation" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We build ingestion, validation, transformation, and delivery processes using maintainable and documented components." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            05
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Quality and Observability" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We add tests, execution logs, alerts, and recovery procedures to detect and investigate unexpected results." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            06
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Deployment and Continuous Improvement" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We deploy the solution, transfer its documentation, and support its evolution as data sources and operational needs change." %}
+                        </p>
+                    </div>
+
                 </div>
 
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">03</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Solutions Lab prototyping" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We test and validate technology viability using fast, functional prototypes and live demos before committing resources to final development." %}
+            {% else %}
+
+                {# Generic development process #}
+                <div class="mx-auto mb-16 max-w-3xl text-center">
+
+                    <h2
+                        id="service-process-title"
+                        class="mb-4 text-center text-2xl font-bold text-slate-900 sm:text-3xl"
+                    >
+                        {% translate "A structured development process" %}
+                    </h2>
+
+                    <p class="mt-3 mb-8 leading-relaxed text-slate-600">
+                        {% translate "We don't build for the sake of coding. Our workflow is structured to mitigate risks, validate ideas early, and ensure robust, production-ready systems from start to finish." %}
                     </p>
+
                 </div>
 
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">04</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Bulletproof development" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We program the core Django and Python architecture following strict corporate standards for security, data redundancy, and high performance." %}
-                    </p>
+                <div class="relative grid grid-cols-1 gap-6 sm:grid-cols-3 lg:grid-cols-6">
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            01
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Discovery & alignment" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We target the real business problem and define the impact metrics we want to improve before recommending any technical solution." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            02
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Simplified requirements" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We distill technical complexity. We outline requirements focused on solving the core challenge, keeping the product intuitive and free of unnecessary bloat." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            03
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Solutions Lab prototyping" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We test and validate technology viability using fast, functional prototypes and live demos before committing resources to final development." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            04
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Bulletproof development" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We program the core Django and Python architecture following strict corporate standards for security, data redundancy, and high performance." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            05
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Testing & interactive documentation" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We run rigorous quality assurance tests and structure clean, accessible documentation so your team can understand and scale the platform autonomously." %}
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                        <div
+                            class="text-xs font-bold text-emerald-600"
+                            aria-hidden="true"
+                        >
+                            06
+                        </div>
+
+                        <h3 class="mt-1 text-sm font-bold text-slate-900">
+                            {% translate "Infinite partnership & support" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We safely deploy the solution and proactively support its evolution, giving decision-makers absolute peace of mind." %}
+                        </p>
+                    </div>
+
                 </div>
 
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">05</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Testing & interactive documentation" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We run rigorous quality assurance tests and structure clean, accessible documentation so your team can understand and scale the platform autonomously." %}
-                    </p>
-                </div>
+            {% endif %}
 
-                <div class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                    <div class="text-xs font-bold text-emerald-600">06</div>
-                    <h3 class="mt-1 text-sm font-bold text-slate-900">
-                        {% translate "Infinite partnership & support" %}
-                    </h3>
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We safely deploy the solution and proactively support its evolution, giving decision-makers absolute peace of mind." %}
-                    </p>
-                </div>
-            </div>
         </div>
     </section>
 
 
     {# Independent specialist positioning #}
-    <section class="bg-slate-100 py-20 sm:py-24">
+    <section
+        class="bg-slate-100 py-20 sm:py-24"
+        aria-labelledby="why-cooltimedia-title"
+    >
         <div class="mx-auto max-w-7xl px-4">
 
             <div class="mx-auto mb-16 max-w-3xl text-center">
@@ -547,78 +728,172 @@
                     {% translate "Why work with Cooltimedia?" %}
                 </p>
 
-                <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">
-                    {% translate "Independent by design. Systematically reliable." %}
-                </h2>
+                {% if page.service_type == "data_engineering" %}
 
-                <p class="mt-4 leading-relaxed text-slate-600">
-                    {% translate "At Cooltimedia, we combine software engineering, process automation, and data infrastructure to eliminate operational chaos and build systems you can sleep easy with." %}
-                </p>
-                <p class="mt-4 leading-relaxed text-slate-600">
-                    {% translate "We operate as a highly specialized boutique studio, ensuring institutional reliability with direct expert execution." %}
-                </p>
+                    <h2
+                        id="why-cooltimedia-title"
+                        class="text-2xl font-bold text-slate-900 sm:text-3xl"
+                    >
+                        {% translate "A Data Engineering Partner for Companies in Panama" %}
+                    </h2>
+
+                    <p class="mt-4 leading-relaxed text-slate-600">
+                        {% translate "We combine data engineering, Python software development, and API integration to turn fragmented information into reliable operational infrastructure." %}
+                    </p>
+
+                    <p class="mt-4 leading-relaxed text-slate-600">
+                        {% translate "As a specialized boutique partner, we provide direct technical collaboration and clear ownership from architecture and implementation through production monitoring." %}
+                    </p>
+
+                {% else %}
+
+                    <h2
+                        id="why-cooltimedia-title"
+                        class="text-2xl font-bold text-slate-900 sm:text-3xl"
+                    >
+                        {% translate "Independent by design. Systematically reliable." %}
+                    </h2>
+
+                    <p class="mt-4 leading-relaxed text-slate-600">
+                        {% translate "At Cooltimedia, we combine software engineering, process automation, and data infrastructure to eliminate operational chaos and build systems you can sleep easy with." %}
+                    </p>
+
+                    <p class="mt-4 leading-relaxed text-slate-600">
+                        {% translate "We operate as a highly specialized boutique studio, ensuring institutional reliability with direct expert execution." %}
+                    </p>
+
+                {% endif %}
 
             </div>
 
-            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {% if page.service_type == "data_engineering" %}
 
-                <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
-                    <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
-                        <span aria-hidden="true">↗</span>
-                    </div>
+                {# Data Engineering positioning #}
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 
-                    <h3 class="mb-3 text-xl font-bold text-slate-900">
-                        {% translate "Business-first engineering" %}
-                    </h3>
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">↗</span>
+                        </div>
 
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We start by understanding your goals, workflows, and operational constraints. Technology must earn its place by solving a concrete business problem." %}
-                    </p>
-                </article>
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Business-Driven Data Architecture" %}
+                        </h3>
 
-                <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
-                    <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
-                        <span aria-hidden="true">◎</span>
-                    </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We begin with the decisions, reports, and operational processes your company needs to support before selecting platforms or designing pipelines." %}
+                        </p>
+                    </article>
 
-                    <h3 class="mb-3 text-xl font-bold text-slate-900">
-                        {% translate "Validated technical edge" %}
-                    </h3>
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">◎</span>
+                        </div>
 
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "Through our Solutions Lab, we actively research and safely integrate advanced tools and AI, ensuring your business gets modern, fully tested solutions." %}
-                    </p>
-                </article>
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Software and Data Engineering Combined" %}
+                        </h3>
 
-                <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
-                    <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
-                        <span aria-hidden="true">⚙</span>
-                    </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "Our experience with Python, backend systems, APIs, and data pipelines allows us to connect operational applications with analytics infrastructure." %}
+                        </p>
+                    </article>
 
-                    <h3 class="mb-3 text-xl font-bold text-slate-900">
-                        {% translate "Direct expert collaboration" %}
-                    </h3>
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">⚙</span>
+                        </div>
 
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "You work directly with the principal specialist designing and developing your solution. We eliminate unnecessary management layers to deliver real, hands-on partnership and clear communication." %}
-                    </p>
-                </article>
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Direct Expert Collaboration" %}
+                        </h3>
 
-                <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
-                    <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
-                        <span aria-hidden="true">✓</span>
-                    </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "You collaborate directly with the specialist responsible for the architecture and implementation, reducing handoffs and keeping technical decisions clear." %}
+                        </p>
+                    </article>
 
-                    <h3 class="mb-3 text-xl font-bold text-slate-900">
-                        {% translate "Robust & documented systems" %}
-                    </h3>
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">✓</span>
+                        </div>
 
-                    <p class="text-sm leading-relaxed text-slate-600">
-                        {% translate "We build systems under our strict 'No Doc, No Deploy' standard. Your business gains a clean, secure, and maintainable tech asset, fully documented so you are never held hostage by a single developer and can scale freely." %}
-                    </p>
-                </article>
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Observable and Documented Systems" %}
+                        </h3>
 
-            </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We include validation rules, execution logs, monitoring, and practical documentation so your team can understand, operate, and evolve the data solution." %}
+                        </p>
+                    </article>
+
+                </div>
+
+            {% else %}
+
+                {# Generic positioning #}
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">↗</span>
+                        </div>
+
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Business-first engineering" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We start by understanding your goals, workflows, and operational constraints. Technology must earn its place by solving a concrete business problem." %}
+                        </p>
+                    </article>
+
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">◎</span>
+                        </div>
+
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Validated technical edge" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "Through our Solutions Lab, we actively research and safely integrate advanced tools and AI, ensuring your business gets modern, fully tested solutions." %}
+                        </p>
+                    </article>
+
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">⚙</span>
+                        </div>
+
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Direct expert collaboration" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "You work directly with the principal specialist designing and developing your solution. We eliminate unnecessary management layers to deliver real, hands-on partnership and clear communication." %}
+                        </p>
+                    </article>
+
+                    <article class="group rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                        <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <span aria-hidden="true">✓</span>
+                        </div>
+
+                        <h3 class="mb-3 text-xl font-bold text-slate-900">
+                            {% translate "Robust & documented systems" %}
+                        </h3>
+
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            {% translate "We build systems under our strict 'No Doc, No Deploy' standard. Your business gains a clean, secure, and maintainable tech asset, fully documented so you are never held hostage by a single developer and can scale freely." %}
+                        </p>
+                    </article>
+
+                </div>
+
+            {% endif %}
+
         </div>
     </section>
 
