@@ -17,6 +17,7 @@
 **/id_ed25519
 **/*credentials*.json
 **/service-account*.json
+**/service_account*.json
 **/client_secret*.json
 .claude/
 .codex/
@@ -36,7 +37,10 @@
 # Database files and dumps
 **/*.sqlite3
 **/*.sql
-**/*.sql.*
+**/*.sql.gz
+**/*.sql.xz
+**/*.sql.bz2
+**/*.sql.zst
 **/*.dump
 **/*.pgdump
 
@@ -48,7 +52,10 @@
 **/*~
 **/*.zip
 **/*.tar
-**/*.tar.*
+**/*.tar.gz
+**/*.tar.xz
+**/*.tar.bz2
+**/*.tar.zst
 **/*.tgz
 **/*.7z
 
