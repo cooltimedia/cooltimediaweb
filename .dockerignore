@@ -1,39 +1,76 @@
-# Django project
+# Docker build-context exclusions.
+# Patterns match from the context root; "**/" also matches nested paths.
+# Keep eligible: manage.py, app/wsgi.py, */migrations/, requirements*.txt,
+# locale/, formats/, static/ and app/static/ (static sources), templates, frontend/src.
+
+# Secrets and local configuration
+**/.env
+**/.env.*
+**/.envrc
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/id_rsa
+**/id_rsa*
+**/id_ecdsa
+**/id_ed25519
+**/*credentials*.json
+**/service-account*.json
+**/client_secret*.json
+.claude/
+.codex/
+.idea/
+.vscode/
+
+# Git metadata
+**/.git
+
+# Uploaded media (MEDIA_ROOT: media/ in dev, app/media/ in base/production)
 /media/
-/static/
-*.sqlite3
+/app/media/
 
-# Python and others
-__pycache__
-*.pyc
-.DS_Store
-*.swp
-/venv/
+# Generated static files (STATIC_ROOT in base settings)
+/staticfiles/
+
+# Database files and dumps
+**/*.sqlite3
+**/*.sql
+**/*.sql.*
+**/*.dump
+**/*.pgdump
+
+# Backups and archives
+**/*.bak
+**/*.backup
+**/*.orig
+**/*.swp
+**/*~
+**/*.zip
+**/*.tar
+**/*.tar.*
+**/*.tgz
+**/*.7z
+
+# Virtual environments
+**/.venv/
+**/venv/
+/env/
+
+# Caches, logs, OS files and dependencies
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+.coverage
+htmlcov/
+**/*.log
+**/.DS_Store
+**/node_modules/
 /tmp/
-/.vagrant/
-/Vagrantfile.local
-node_modules/
-/npm-debug.log
-/.idea/
-.vscode
-coverage
-.python-version
 
-# Distribution / packaging
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
+# Python packaging output
+/build/
+/dist/
 *.egg-info/
-.installed.cfg
-*.egg
