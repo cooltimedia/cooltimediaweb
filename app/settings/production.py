@@ -25,6 +25,11 @@ STATIC_URL = "/static/"
 MEDIA_ROOT = PROJECT_DIR / "media"
 MEDIA_URL = "/media/"
 
+# Analytics: the production GTM container, loaded only for the domains in
+# ANALYTICS_ALLOWED_HOSTS (base.py), never in Wagtail previews.
+GTM_CONTAINER_ID = config("GTM_CONTAINER_ID", default="GTM-MDP4KRH4")
+ANALYTICS_ENABLED = config("ANALYTICS_ENABLED", default=True, cast=bool)
+
 # ManifestStaticFilesStorage is recommended in production, to prevent
 # outdated JavaScript / CSS assets being served from cache
 # (e.g. after a Wagtail upgrade).
