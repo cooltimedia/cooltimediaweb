@@ -68,7 +68,7 @@ msgstr "Navegación móvil"
 
 #: blog/templates/blog/blog_index_page.html:12
 msgid "Explore our"
-msgstr "Explorar demo"
+msgstr "Explora nuestro"
 
 #: blog/templates/blog/blog_index_page.html:69
 msgid "Read more"
@@ -830,8 +830,6 @@ msgstr ""
 "bajo estrictos protocolos."
 
 #: home/templates/home/services/service_page.html:473
-#, fuzzy
-#| msgid "A structured development process"
 msgid "A Structured Data Engineering Process"
 msgstr "Un proceso estructurado de ingeniería de datos"
 
@@ -1228,8 +1226,6 @@ msgstr ""
 "genera el mayor impacto práctico y directo para tu organización."
 
 #: home/templates/home/services/services_page.html:322
-#, fuzzy
-#| msgid "Let's discuss the challenge you need to solve."
 msgid "Let’s discuss the challenge you need to solve."
 msgstr "Conversemos sobre el desafío operativo que necesitas resolver hoy."
 
