@@ -1,14 +1,16 @@
 {% extends "base.html" %}
 
-{% load wagtailcore_tags wagtailimages_tags i18n seo_tags %}
+{% load wagtailcore_tags wagtailimages_tags i18n seo_tags page_tags %}
 
 
 {% block extra_css %}
 {% canonical_page_url page as canonical_url %}
+{% if page.body|has_block_type:"code" %}
 <link
     href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
     rel="stylesheet"
 >
+{% endif %}
 
 <script type="application/ld+json">
 {
@@ -983,5 +985,7 @@
 
 
 {% block extra_js %}
+{% if page.body|has_block_type:"code" %}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+{% endif %}
 {% endblock %}

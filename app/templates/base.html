@@ -70,7 +70,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-        <link rel="stylesheet" type="text/css" href="{% static 'css/app.css' %}">
+        {# css/app.css and js/app.js are empty placeholders and are not requested. #}
         <link rel="stylesheet" href="{% static 'css/tailwind.min.css' %}">
         
         <link rel="icon" type="image/png" href="{% static 'images/favicon-96x96.png' %}" sizes="96x96" />
@@ -107,8 +107,6 @@
 
         {% include "includes/footer.html" %}
         
-        {# Global javascript #}
-        <script type="text/javascript" src="{% static 'js/app.js' %}"></script>
         <!-- Google Tag Manager (DataLayer) -->
         <script>
         (function () {
