@@ -32,7 +32,9 @@ def canonical_page_url(context, page=None):
 
     request = context.get("request")
 
-    if page is not None:
+    # Non-Wagtail views (404/500, search, MVP demos) have no ``page`` in their
+    # context, and Django resolves the missing variable to "" (not None).
+    if hasattr(page, "get_url"):
         raw_url = page.get_url(request=request) or page.url
     elif request is not None:
         raw_url = request.path
