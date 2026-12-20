@@ -13,7 +13,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 import os
 from pathlib import Path
-from decouple import config
+from decouple import Csv, config
 from django.utils.translation import gettext_lazy as _
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
@@ -100,6 +100,7 @@ TEMPLATES = [
                 "django.contrib.messages.context_processors.messages",
                 "wagtail.contrib.settings.context_processors.settings",
                 "django.template.context_processors.i18n",
+                "app.context_processors.analytics",
             ],
         },
     },
@@ -235,6 +236,27 @@ WAGTAILIMAGES_FORMAT_CONVERSIONS = {
     'avif': 'avif',
     'webp': 'webp',
 }
+
+# Analytics (Google Tag Manager). See app/context_processors.py.
+# Safe by default: disabled, no container and only the canonical domain
+# allowed. app/settings/production.py enables the production container.
+# Local QA with a *separate test container*: set GTM_CONTAINER_ID,
+# ANALYTICS_ENABLED=true and ANALYTICS_ALLOWED_HOSTS=localhost in the
+# local .env. Never point a non-production environment at GTM-MDP4KRH4.
+GTM_CONTAINER_ID = config("GTM_CONTAINER_ID", default="")
+ANALYTICS_ENABLED = config("ANALYTICS_ENABLED", default=False, cast=bool)
+ANALYTICS_ALLOWED_HOSTS = config(
+    "ANALYTICS_ALLOWED_HOSTS",
+    default="cooltimedia.com",
+    cast=Csv(),
+)
+
+# Functional demo screens that reload themselves (QFlow public display reloads
+# every 30 seconds) would inflate page_view counts.
+ANALYTICS_EXCLUDED_PATH_PREFIXES = (
+    "/demo/qflow/public/",
+    "/es/demo/qflow/public/",
+)
 
 #Email
 EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"

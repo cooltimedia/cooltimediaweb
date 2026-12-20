@@ -1,12 +1,14 @@
 {% extends "base.html" %}
-{% load wagtailcore_tags wagtailimages_tags i18n seo_tags %}
+{% load wagtailcore_tags wagtailimages_tags i18n seo_tags page_tags %}
 
 {% block extra_css %}
 {% canonical_page_url page as canonical_url %}
 {% if page.search_image %}
     {% public_absolute_url page.search_image.url as article_image_url %}
 {% endif %}
+{% if page.body|has_block_type:"code" %}
 <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+{% endif %}
 
 <script type="application/ld+json">
 {
@@ -82,10 +84,13 @@
                     <figure class="my-8 w-full">
                         {# Optimization: WebP format and responsive sizes #}
                         {% image block.value width-1200 format-webp as webp_img %}
+                        {# The opening image is usually the LCP element: never lazy-load it. #}
                         <img src="{{ webp_img.url }}" 
+                            width="{{ webp_img.width }}"
+                            height="{{ webp_img.height }}"
                             alt="{{ block.value.caption|default:page.title }}"
                             class="w-full h-auto block rounded-lg shadow-lg" 
-                            loading="lazy">
+                            {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
                         {% if block.value.caption %}
                             <figcaption class="mt-3 text-center text-sm text-slate-500 italic">
                                 {{ block.value.caption }}
@@ -155,5 +160,7 @@
 {% endblock %}
 
 {% block extra_js %}
+{% if page.body|has_block_type:"code" %}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+{% endif %}
 {% endblock %}

@@ -38,13 +38,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="{% static 'images/apple-touch-icon.png' %}" />
     <link rel="manifest" href="{% static 'images/site.webmanifest' %}" />
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-MDP4KRH4');</script>
-    <!-- End Google Tag Manager -->
+    {% include "includes/analytics_head.html" %}
 
     <style>
         body {
@@ -56,10 +50,7 @@
 
 <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MDP4KRH4"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
+    {% include "includes/analytics_body.html" %}
 
     <main class="mx-auto min-h-screen max-w-md bg-white shadow-sm md:my-8 md:min-h-0 md:max-w-5xl md:rounded-3xl md:border md:border-slate-100 relative">
 

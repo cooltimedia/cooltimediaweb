@@ -11,6 +11,7 @@ from django.shortcuts import redirect, render
 from django.views import View
 from django.views.generic import DetailView, FormView, ListView, TemplateView
 from django.utils.decorators import method_decorator
+from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.clickjacking import xframe_options_sameorigin
 
 # Local imports
@@ -48,8 +49,13 @@ class LoginView(FormView):
     
         # --- DYNAMIC REDIRECTION LOGIC ---
         # 1. Check if there is a 'next' parameter in the URL (standard Django)
+        # Only same-host relative/absolute URLs are accepted (no open redirect).
         next_url = self.request.GET.get('next')
-        if next_url:
+        if next_url and url_has_allowed_host_and_scheme(
+            url=next_url,
+            allowed_hosts={self.request.get_host()},
+            require_https=self.request.is_secure(),
+        ):
             return redirect(next_url)
 
         # 2. Default fallback for THIS specific demo

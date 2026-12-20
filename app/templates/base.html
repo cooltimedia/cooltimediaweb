@@ -1,4 +1,4 @@
-{% load static wagtailcore_tags wagtailuserbar wagtailimages_tags i18n seo_tags %}
+{% load static wagtailcore_tags wagtailuserbar wagtailimages_tags i18n seo_tags page_tags %}
 {% get_current_language as LANGUAGE_CODE %}
 {% canonical_page_url page as canonical_url %}
 <!DOCTYPE html>
@@ -70,7 +70,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-        <link rel="stylesheet" type="text/css" href="{% static 'css/app.css' %}">
+        {# css/app.css and js/app.js are empty placeholders and are not requested. #}
         <link rel="stylesheet" href="{% static 'css/tailwind.min.css' %}">
         
         <link rel="icon" type="image/png" href="{% static 'images/favicon-96x96.png' %}" sizes="96x96" />
@@ -88,22 +88,15 @@
 
     {% endblock %}
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-MDP4KRH4');</script>
-    <!-- End Google Tag Manager -->
+    {# GTM loads only where app.context_processors.analytics allows it. #}
+    {% include "includes/analytics_head.html" %}
 
     </head>
 
-    <body class="{% block body_class %}{% endblock %}font-sans text-slate-900">
+    {% analytics_content_type page as analytics_content_type_value %}
+    <body class="{% block body_class %}{% endblock %}font-sans text-slate-900" data-analytics-content-type="{{ analytics_content_type_value }}">
 
-        <!-- Google Tag Manager (noscript) -->
-        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MDP4KRH4"
-        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-        <!-- End Google Tag Manager (noscript) -->
+        {% include "includes/analytics_body.html" %}
 
         {% wagtailuserbar %}
         {% include "includes/top_menu.html" %}
@@ -114,8 +107,6 @@
 
         {% include "includes/footer.html" %}
         
-        {# Global javascript #}
-        <script type="text/javascript" src="{% static 'js/app.js' %}"></script>
         <!-- Google Tag Manager (DataLayer) -->
         <script>
         (function () {
@@ -133,7 +124,9 @@
                 const payload = {
                     event: analyticsEvent,
                     content_language:
-                        document.documentElement.lang || "unknown"
+                        document.documentElement.lang || "unknown",
+                    content_type:
+                        document.body.dataset.analyticsContentType || "unknown"
                 };
 
                 const attributes = {
@@ -145,10 +138,11 @@
                     analyticsDestinationService: "destination_service"
                 };
 
+                // Always send every parameter: GTM's data model keeps keys from
+                // earlier pushes, so a missing key must be reset to undefined or
+                // a later event would inherit the previous click's value.
                 Object.entries(attributes).forEach(function ([datasetKey, parameterName]) {
-                    if (element.dataset[datasetKey]) {
-                        payload[parameterName] = element.dataset[datasetKey];
-                    }
+                    payload[parameterName] = element.dataset[datasetKey] || undefined;
                 });
 
                 window.dataLayer.push(payload);
